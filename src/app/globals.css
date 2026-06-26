@@ -1348,6 +1348,7 @@ svg {
 .site-footer > div:first-child {
   display: grid;
   gap: 14px;
+  align-content: start;
 }
 
 .site-footer .eyebrow {
@@ -1366,6 +1367,47 @@ svg {
   font-size: 1.02rem;
 }
 
+.footer-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.footer-contact-actions .button {
+  min-height: 46px;
+}
+
+.footer-button-muted {
+  border-color: rgb(255 250 241 / 18%);
+  background: rgb(255 250 241 / 10%);
+  color: #fffaf1;
+}
+
+.footer-button-muted:hover {
+  border-color: rgb(143 224 210 / 42%);
+  background: rgb(255 250 241 / 15%);
+}
+
+.footer-link-groups {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-group {
+  display: grid;
+  gap: 10px;
+}
+
+.contact-group-title {
+  color: rgb(255 250 241 / 68%);
+  font-size: var(--text-xs);
+  font-weight: 860;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
 .contact-grid {
   gap: 10px;
 }
@@ -1374,8 +1416,8 @@ svg {
   grid-template-columns: auto 1fr auto;
   justify-content: space-between;
   gap: 12px;
-  min-height: 54px;
-  padding-inline: 14px;
+  min-height: 58px;
+  padding: 10px 14px;
   border: 1px solid rgb(255 250 241 / 16%);
   border-radius: var(--radius-sm);
   background: rgb(255 250 241 / 8%);
@@ -1384,10 +1426,34 @@ svg {
   transition: border-color var(--duration-fast) var(--ease-standard), background var(--duration-fast) var(--ease-standard), color var(--duration-fast) var(--ease-standard);
 }
 
+.contact-grid a > span {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.contact-grid strong {
+  color: #fffaf1;
+  font-size: 0.94rem;
+  line-height: 1.25;
+}
+
+.contact-grid small {
+  color: rgb(255 250 241 / 66%);
+  font-size: 0.78rem;
+  font-weight: 740;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
 .contact-grid a:hover {
   border-color: rgb(143 224 210 / 42%);
   background: rgb(255 250 241 / 13%);
   color: #fffaf1;
+}
+
+.contact-grid a:hover small {
+  color: rgb(255 250 241 / 78%);
 }
 
 .not-found-page {

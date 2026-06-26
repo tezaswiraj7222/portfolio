@@ -29,6 +29,9 @@ The remaining work is mostly visitor-critical UX, mobile behavior, contact conve
 - Added a richer accent model with primary, warm, and cool accent roles.
 - Shifted the light theme away from beige-heavy styling into a fresher green/teal base.
 - Added stronger visual depth to hero, proof panel, cards, chips, principles, about, and featured work.
+- Added verified direct contact details from the resume PDF: email, phone, and LinkedIn.
+- Reworked the footer into `Reach me` and `Proof` groups so contact conversion is direct instead of mixed with project links.
+- Added LinkedIn to the header action cluster as a professional profile shortcut.
 
 ### Verified
 
@@ -68,8 +71,8 @@ The remaining work is mostly visitor-critical UX, mobile behavior, contact conve
 - Mobile navigation is not implemented yet.
 - Active navigation state is not implemented yet.
 - Journal nav still points to the homepage journal section instead of making `/journal` the explicit top-level destination.
-- Direct email and LinkedIn contact paths are not added yet.
-- Footer contact/proof link grouping is not redesigned yet.
+- Direct email, phone, and LinkedIn contact paths are now added.
+- Footer contact/proof link grouping is now redesigned.
 
 ### Content And Storytelling
 
@@ -104,17 +107,16 @@ The remaining work is mostly visitor-critical UX, mobile behavior, contact conve
 ## Recommended Next Order
 
 1. Mobile navigation.
-2. Contact conversion: email, LinkedIn, GitHub, Resume, plus separate proof links.
-3. Journal nav decision: make top nav `Journal` route to `/journal` or add a separate route link.
-4. Active nav state.
-5. Responsive screenshot pass at 1024px, 900px, 768px, 430px, and 390px.
-6. Project metadata and proof improvements.
-7. SEO/social metadata.
-8. Accessibility smoke checks.
-9. Restrained motion layer.
+2. Journal nav decision: make top nav `Journal` route to `/journal` or add a separate route link.
+3. Active nav state.
+4. Responsive screenshot pass at 1024px, 900px, 768px, 430px, and 390px.
+5. Project metadata and proof improvements.
+6. SEO/social metadata.
+7. Accessibility smoke checks.
+8. Restrained motion layer.
 
 ## Current Assessment
 
-The foundation is now substantially stronger than it was. The site is visually more vibrant and structurally safer, but the portfolio is not yet complete against the full audit backlog.
+The foundation is now substantially stronger than it was. The site is visually more vibrant and structurally safer, and direct contact conversion is now covered, but the portfolio is not yet complete against the full audit backlog.
 
-The next most important work is not more color polish. It is mobile navigation and direct contact conversion, because those affect whether a visitor can actually move through the portfolio and reach Tezaswi easily.
+The next most important work is not more color polish. It is mobile navigation, because that affects whether a visitor can actually move through the portfolio on smaller screens.

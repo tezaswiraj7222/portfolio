@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowUpRight, Code2, FileDown } from "lucide-react";
+import { ArrowUpRight, BriefcaseBusiness, Code2, FileDown } from "lucide-react";
+import { contactLinks } from "@/data/contact";
 import { resumeHref } from "@/data/projects";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -31,6 +32,9 @@ export function SiteHeader() {
         <ThemeToggle />
         <a className="icon-link" href="https://github.com/tezaswiraj7222" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">
           <Code2 aria-hidden="true" size={18} />
+        </a>
+        <a className="icon-link" href={contactLinks.linkedin} target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile">
+          <BriefcaseBusiness aria-hidden="true" size={18} />
         </a>
         <a className="button button-compact button-muted" href={resumeHref} target="_blank" rel="noreferrer">
           <FileDown aria-hidden="true" size={16} />

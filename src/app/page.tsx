@@ -117,10 +117,10 @@ export default function Home() {
           <div className="journal-home-layout">
             <JournalCard entry={featuredJournalEntry} featured />
             <div className="journal-home-copy">
-              <p className="eyebrow">Pilot story</p>
-              <h3>MCP Postman Runner starts the journal.</h3>
+              <p className="eyebrow">Source-backed stories</p>
+              <h3>The journal connects polished projects to real engineering pressure.</h3>
               <p>
-                Instead of listing repository markdown, the journal turns the docs into a guided story: what broke the workflow, what decisions mattered, and where visitors can verify the source evidence.
+                Instead of listing repository markdown, the journal turns docs into guided stories: what broke the workflow, what decisions mattered, and where visitors can verify the source evidence.
               </p>
               <Link className="text-link" href="/journal">
                 Browse journal

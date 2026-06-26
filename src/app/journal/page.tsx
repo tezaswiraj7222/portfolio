@@ -38,7 +38,7 @@ export default function JournalPage() {
           <SectionHeading
             eyebrow="Featured story"
             title="Start with the first public tooling story."
-            description="The journal starts with one project at a time. MCP Postman Runner is the pilot because the docs, npm package, architecture, security model, and release path are public and verifiable."
+            description="The journal starts with source-backed project stories: what broke, what decisions mattered, and where the evidence lives."
           />
           <div className="journal-feature-layout">
             <JournalCard entry={featuredEntry} featured />
@@ -61,18 +61,20 @@ export default function JournalPage() {
           <SectionHeading
             eyebrow="By project"
             title="A curated map, not a raw docs folder."
-            description="Every future project will get a small set of source-backed entries: story, architecture, security or operations, release notes, and lessons."
+            description="Each entry turns repository notes into a guided story: product pressure, architecture choices, operational proof, and lessons learned."
           />
-          <div className="journal-project-row">
-            <div>
-              <h3>MCP Postman Runner</h3>
-              <p>Agentic API testing, Postman folder execution, assertion evidence, MCP transport, npm release.</p>
+          {journalEntries.map((entry) => (
+            <div key={entry.slug} className="journal-project-row">
+              <div>
+                <h3>{entry.projectTitle}</h3>
+                <p>{entry.summary}</p>
+              </div>
+              <Link className="text-link" href={`/journal/${entry.slug}`}>
+                Read story
+                <ArrowRight aria-hidden="true" size={16} />
+              </Link>
             </div>
-            <Link className="text-link" href={`/journal/${featuredEntry.slug}`}>
-              Read the pilot story
-              <ArrowRight aria-hidden="true" size={16} />
-            </Link>
-          </div>
+          ))}
         </section>
       </main>
       <SiteFooter />
