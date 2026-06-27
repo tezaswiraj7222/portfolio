@@ -56,12 +56,12 @@ export interface JournalEntry {
   }[];
 }
 
-const mcpPostmanDocsBase = "/docs/journal-mcp-postman-runner";
-const tuitionErpDocsBase = "/docs/journal-tuition-erp";
-const schoolErpDocsBase = "/docs/journal-school-erp";
-const coreReactDocsBase = "/docs/journal-core-react-design-system";
-const jiraMcpDocsBase = "/docs/journal-jira-mcp-server";
-const resumeAtsDocsBase = "/docs/journal-resume-ats-builder";
+const mcpPostmanDocsBase = "/journal/evidence/journal-mcp-postman-runner";
+const tuitionErpDocsBase = "/journal/evidence/journal-tuition-erp";
+const schoolErpDocsBase = "/journal/evidence/journal-school-erp";
+const coreReactDocsBase = "/journal/evidence/journal-core-react-design-system";
+const jiraMcpDocsBase = "/journal/evidence/journal-jira-mcp-server";
+const resumeAtsDocsBase = "/journal/evidence/journal-resume-ats-builder";
 
 export const journalEntries = [
   {
@@ -999,7 +999,7 @@ export const journalValueCards = [
   },
   {
     title: "Proof",
-    description: "Links to npm, GitHub, changelogs, and canonical source docs for verification.",
+    description: "Styled evidence pages, release notes, package links, and source-backed docs for verification.",
     icon: PackageCheck,
   },
 ] as const;

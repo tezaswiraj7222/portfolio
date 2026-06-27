@@ -71,14 +71,18 @@ export default async function JournalArticlePage({ params }: JournalArticleProps
               <Icon size={22} />
             </span>
             <h2>Evidence rail</h2>
-            <p>Read the story first, then verify it through the public package, repository, and source docs.</p>
+            <p>Read the story first, then verify it through polished local evidence docs and public product links.</p>
             <div className="journal-link-list">
-              {entry.sourceLinks.map((link) => (
-                <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
-                  {link.label}
-                  <ArrowUpRight aria-hidden="true" size={15} />
-                </a>
-              ))}
+              {entry.sourceLinks.map((link) => {
+                const isExternal = link.href.startsWith("http");
+
+                return (
+                  <a key={link.href} href={link.href} target={isExternal ? "_blank" : undefined} rel={isExternal ? "noreferrer" : undefined}>
+                    {link.label}
+                    <ArrowUpRight aria-hidden="true" size={15} />
+                  </a>
+                );
+              })}
             </div>
           </aside>
         </section>
