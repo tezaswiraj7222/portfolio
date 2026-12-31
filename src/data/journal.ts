@@ -383,8 +383,8 @@ export const journalEntries = [
       },
     ],
     sourceLinks: [
-      { label: "Business page", href: "https://edusyn.online" },
-      { label: "Demo tenant", href: "https://demo.coaching.edusyn.online" },
+      { label: "Business page", href: "https://anahatlab.in" },
+      { label: "Demo tenant", href: "https://demo.coaching.anahatlab.in" },
       { label: "Evidence docs", href: `${tuitionErpDocsBase}/backend-readme.md` },
     ],
   },
@@ -553,7 +553,7 @@ export const journalEntries = [
       },
     ],
     sourceLinks: [
-      { label: "Live site", href: "https://school.edusyn.online" },
+      { label: "Live site", href: "https://school.anahatlab.in" },
       { label: "API evidence", href: `${schoolErpDocsBase}/api-documentation.md` },
     ],
   },
