@@ -90,7 +90,7 @@ export function SiteFooter() {
               </span>
               <SquareArrowOutUpRight aria-hidden="true" />
             </a>
-            <a href="https://school.edusyn.online" target="_blank" rel="noreferrer">
+            <a href="https://school.anahatlab.in" target="_blank" rel="noreferrer">
               <School aria-hidden="true" />
               <span>
                 <strong>School ERP</strong>

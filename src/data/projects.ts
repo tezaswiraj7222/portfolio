@@ -83,7 +83,7 @@ export const projects = [
       { label: "Auth", value: "Keycloak" },
     ],
     links: [
-      { label: "Live site", href: "https://school.edusyn.online" },
+      { label: "Live site", href: "https://school.anahatlab.in" },
     ],
     icon: GraduationCap,
     visual: "services",
@@ -151,8 +151,8 @@ export const projects = [
       { label: "Validation", value: "Zod" },
     ],
     links: [
-      { label: "Business page", href: "https://edusyn.online" },
-      { label: "Demo tenant", href: "https://demo.coaching.edusyn.online" },
+      { label: "Business page", href: "https://anahatlab.in" },
+      { label: "Demo tenant", href: "https://demo.coaching.anahatlab.in" },
     ],
     icon: DatabaseZap,
     visual: "tuition",
